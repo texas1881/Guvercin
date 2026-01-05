@@ -1,29 +1,55 @@
-🕊️ Güvercin – Kişisel Siber Güvenlik AI
+Güvercin
 
-Güvercin 🕊️, kişisel siber güvenlik çalışmalarınızı desteklemek için geliştirilmiş akıllı bir yapay zekâdır. Web uygulamaları, güvenlik açıkları ve siber saldırı senaryoları hakkında hızlı, anlaşılır ve pratik yanıtlar sunar.
+Kişisel siber güvenlik çalışmalarını desteklemek için geliştirilmiş bir yardımcı yapay zekâ sistemidir.
+Web uygulama güvenliği ve yaygın zafiyetler hakkında hızlı ve net teknik bilgi sağlar.
 
-🚀 Özellikler
+Kapsam
 
-🔒 Güvenlik Odaklı: XSS, SQL Injection, CSRF, API güvenliği, token yönetimi ve oturum güvenliği gibi kritik konuları anlayabilir.
+Güvercin aşağıdaki başlıklarda destek sunar:
 
-🤖 Akıllı Öneriler: Risk analizleri ve güvenlik tavsiyeleri sağlar.
+XSS, SQL Injection, CSRF
 
-🧩 Kişisel Asistan: Siber güvenlik çalışmalarınızda rehberlik ve bilgi desteği sunar.
+Web ve API güvenliği
 
-⚡ Hızlı ve Pratik: Sorularınıza anında ve anlaşılır cevaplar üretir.
+Token ve oturum yönetimi
 
-💡 Kullanım Alanları
+Temel saldırı vektörleri ve savunma yöntemleri
 
-Kişisel pentest ve güvenlik analizleri.
+Güvenlik risklerinin yorumlanması
 
-Web uygulamaları için güvenlik risklerini değerlendirme.
+Kullanım Amacı
 
-Siber güvenlik öğrenme ve referans aracı olarak.
+Kişisel pentest ve güvenlik analizleri
 
-✨ Öne Çıkan Avantajlar
+Web uygulamalarında risk değerlendirmesi
 
-✅ Kendi siber güvenlik çalışmalarınızı hızlandırır.
+Siber güvenlik öğrenme ve tekrar amaçlı kullanım
 
-✅ Güvenlik konularında doğru ve anlaşılır yanıtlar sağlar.
+Teknik referans ve karar destek aracı
 
-✅ Kişisel AI siber güvenlik asistanınız olur.
+Yaklaşım
+
+Sade ve doğrudan anlatım
+
+Gereksiz teoriye girmeden pratik bilgi
+
+Tutarlı ve tekrarlanabilir cevap yapısı
+
+Kişisel kullanım odaklı tasarım
+
+Hedef Kullanıcı
+
+Bireysel siber güvenlik meraklıları
+
+Web güvenliği ile çalışan geliştiriciler
+
+Kendi öğrenme sürecini yöneten kullanıcılar
+
+Not
+
+Bu proje eğitim ve kişisel kullanım amaçlıdır.
+Gerçek sistemler üzerinde yapılacak testler ilgili yasal ve etik kurallara uygun şekilde gerçekleştirilmelidir.
+
+Durum
+
+Proje aktif olarak geliştirilmektedir.
