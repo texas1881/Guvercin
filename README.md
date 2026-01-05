@@ -1,55 +1,131 @@
+<!-- ===== Güvercin | Minimal Professional README ===== -->
+
+<div align="center">
+
+<h1 style="font-weight:600; letter-spacing:0.5px;">
 Güvercin
+</h1>
 
-Kişisel siber güvenlik çalışmalarını desteklemek için geliştirilmiş bir yardımcı yapay zekâ sistemidir.
-Web uygulama güvenliği ve yaygın zafiyetler hakkında hızlı ve net teknik bilgi sağlar.
+<p style="max-width:720px; color:#555; font-size:15px;">
+Kişisel siber güvenlik çalışmalarını desteklemek için geliştirilmiş
+hafif, sade ve pratik bir yardımcı yapay zekâ sistemi.
+</p>
 
-Kapsam
+<hr style="width:60%; border:0; border-top:1px solid #e5e7eb;">
 
-Güvercin aşağıdaki başlıklarda destek sunar:
+</div>
 
-XSS, SQL Injection, CSRF
+<style>
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
 
-Web ve API güvenliği
+.section {
+  animation: fadeUp 0.6s ease-out forwards;
+  margin: 32px auto;
+  max-width: 820px;
+}
 
-Token ve oturum yönetimi
+.section h2 {
+  font-size: 16px;
+  font-weight: 600;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 6px;
+  margin-bottom: 12px;
+}
 
-Temel saldırı vektörleri ve savunma yöntemleri
+.section ul {
+  padding-left: 18px;
+  color: #444;
+  font-size: 14px;
+}
 
-Güvenlik risklerinin yorumlanması
+.section p {
+  color: #444;
+  font-size: 14px;
+  line-height: 1.6;
+}
+</style>
 
-Kullanım Amacı
+<div class="section">
 
-Kişisel pentest ve güvenlik analizleri
+<h2>Kapsam</h2>
 
-Web uygulamalarında risk değerlendirmesi
+<ul>
+  <li>XSS, SQL Injection, CSRF</li>
+  <li>Web ve API güvenliği</li>
+  <li>Token ve oturum (session) yönetimi</li>
+  <li>Temel saldırı vektörleri ve savunma yaklaşımları</li>
+  <li>Güvenlik risklerinin yorumlanması</li>
+</ul>
 
-Siber güvenlik öğrenme ve tekrar amaçlı kullanım
+</div>
 
-Teknik referans ve karar destek aracı
+<div class="section">
 
-Yaklaşım
+<h2>Kullanım Amacı</h2>
 
-Sade ve doğrudan anlatım
+<ul>
+  <li>Kişisel penetration testing çalışmaları</li>
+  <li>Web uygulamalarında güvenlik risk değerlendirmesi</li>
+  <li>Siber güvenlik öğrenme ve tekrar süreçleri</li>
+  <li>Hızlı teknik referans ve karar destek</li>
+</ul>
 
-Gereksiz teoriye girmeden pratik bilgi
+</div>
 
-Tutarlı ve tekrarlanabilir cevap yapısı
+<div class="section">
 
-Kişisel kullanım odaklı tasarım
+<h2>Yaklaşım</h2>
 
-Hedef Kullanıcı
+<ul>
+  <li>Sade ve doğrudan anlatım</li>
+  <li>Gereksiz teoriye girmeden pratik bilgi</li>
+  <li>Tutarlı ve tekrarlanabilir cevap yapısı</li>
+  <li>Kişisel kullanım odaklı tasarım</li>
+</ul>
 
-Bireysel siber güvenlik meraklıları
+</div>
 
-Web güvenliği ile çalışan geliştiriciler
+<div class="section">
 
-Kendi öğrenme sürecini yöneten kullanıcılar
+<h2>Hedef Kullanıcı</h2>
 
-Not
+<ul>
+  <li>Bireysel siber güvenlik meraklıları</li>
+  <li>Web güvenliği ile çalışan geliştiriciler</li>
+  <li>Kendi öğrenme sürecini yöneten kullanıcılar</li>
+</ul>
 
+</div>
+
+<div class="section">
+
+<h2>Not</h2>
+
+<p>
 Bu proje eğitim ve kişisel kullanım amaçlıdır.
-Gerçek sistemler üzerinde yapılacak testler ilgili yasal ve etik kurallara uygun şekilde gerçekleştirilmelidir.
+Gerçek sistemler üzerinde yapılacak testler ilgili yasal ve etik kurallar
+çerçevesinde gerçekleştirilmelidir.
+</p>
 
-Durum
+</div>
 
+<div class="section">
+
+<h2>Durum</h2>
+
+<p>
 Proje aktif olarak geliştirilmektedir.
+</p>
+
+</div>
+
+<!-- ===== End README ===== -->
