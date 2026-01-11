@@ -1,51 +1,62 @@
 # Güvercin
 
-<p align="center">
-  <svg width="120" height="80" viewBox="0 0 120 80" xmlns="http://www.w3.org/2000/svg" aria-label="Güvercin">
-    <g fill="none" stroke="#555" stroke-width="2">
-      <path d="M20 40 C40 20, 60 20, 80 40" />
-      <path d="M20 40 C40 60, 60 60, 80 40" />
-      <circle cx="90" cy="40" r="3" fill="#555"/>
-      <animateTransform
-        attributeName="transform"
-        type="translate"
-        from="0 0"
-        to="2 0"
-        dur="1.8s"
-        repeatCount="indefinite" />
-    </g>
-  </svg>
-</p>
+Güvercin is an academically oriented personal project developed to support structured learning and analytical thinking in the field of cybersecurity.
 
-Güvercin, bireysel siber güvenlik çalışmalarını desteklemek amacıyla geliştirilmiş hafif bir kişisel sistemdir.  
-Web güvenliği, yaygın zafiyetler ve risk değerlendirmesi konularında kısa ve doğrudan teknik rehberlik sunmayı amaçlar.
+The project focuses on web security concepts, common vulnerabilities, and fundamental risk assessment principles through concise and well-structured technical documentation.  
+**The primary documentation of this project is written in Turkish**, reflecting the author's native language and learning process.
 
-## Kapsam
+Rather than functioning as an automated security tool, Güvercin is designed as a conceptual learning and reference framework that emphasizes ethical evaluation and responsible understanding of security mechanisms.
 
-- XSS, SQL Injection, CSRF
-- Web uygulaması ve API güvenliği
-- Token ve oturum (session) yönetimi
-- Temel saldırı vektörleri
-- Savunma yaklaşımlarına dair genel çerçeve
+---
 
-## Kullanım Amacı
+## Academic Focus
 
-- Kişisel penetration testing çalışmaları
-- Web uygulamalarında güvenlik risk değerlendirmesi
-- Siber güvenlik öğrenme ve tekrar süreçleri
-- Teknik konularda hızlı referans ihtiyacı
+- Web security fundamentals  
+- Common web vulnerabilities (XSS, SQL Injection, CSRF)  
+- Web application and API security concepts  
+- Token-based authentication and session management  
+- High-level attack vectors and threat modeling  
+- Conceptual defensive and risk mitigation strategies  
 
-## Yaklaşım
+---
 
-- Sade ve doğrudan teknik anlatım
-- Gereksiz teorik detaylardan kaçınma
-- Tutarlı ve tekrar edilebilir bilgi sunumu
-- Kişisel kullanım odaklı yapı
+## Educational Objectives
 
-## Sorumluluk Reddi
+- Support self-directed learning in cybersecurity  
+- Strengthen theoretical understanding through structured analysis  
+- Build a solid foundation in web application security  
+- Provide a concise and reliable reference for revision  
+- Promote ethical and responsible security research practices  
 
-Bu proje eğitim ve kişisel kullanım amaçlıdır. Sağlanan bilgiler izinsiz erişim veya yasa dışı faaliyetler için kullanılmamalıdır. Gerçek sistemler üzerinde yapılacak tüm testler, ilgili yasal düzenlemelere ve etik kurallara uygun şekilde gerçekleştirilmelidir.
+---
 
-## Durum
+## Methodology
 
-Proje aktif olarak geliştirilmektedir.
+The project follows a minimalistic and academically grounded approach:
+
+- Emphasis on clarity, structure, and technical accuracy  
+- Avoidance of unnecessary implementation complexity  
+- Focus on conceptual understanding rather than exploitation  
+- Consistent and repeatable documentation structure  
+- Continuous refinement aligned with learning outcomes  
+
+---
+
+## Language Note
+
+While this README is provided in English for accessibility and academic presentation, **the core content and technical documentation within the project are written in Turkish**.
+
+---
+
+## Ethical Considerations
+
+Güvercin is intended strictly for educational and personal research purposes.  
+It does not promote or support unauthorized access, misuse, or illegal activities.
+
+Any security analysis or testing derived from the concepts discussed in this project must be conducted in accordance with applicable laws, institutional policies, and ethical standards.
+
+---
+
+## Project Status
+
+This project is actively maintained and continuously improved as part of an ongoing learning process in cybersecurity.
