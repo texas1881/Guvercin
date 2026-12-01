@@ -2,10 +2,11 @@
 
 # Güvercin
 
-**Web güvenliği, yaygın zafiyetler ve savunma yaklaşımlarını ele alan akademik odaklı siber güvenlik dokümantasyon projesi.**
+**Yapay zekâ destekli web güvenliği, zafiyet analizi ve savunma yaklaşımlarını bir araya getiren siber güvenlik projesi.**
 
 <p>
   <img src="https://img.shields.io/badge/Focus-Web%20Security-2563eb?style=flat-square" alt="Web Security" />
+  <img src="https://img.shields.io/badge/AI-Security%20Model-0ea5e9?style=flat-square" alt="AI Security Model" />
   <img src="https://img.shields.io/badge/Type-Research%20%26%20Docs-0f172a?style=flat-square" alt="Research" />
 </p>
 
@@ -20,12 +21,13 @@
 
 ## Genel Bakış
 
-**Güvercin**, siber güvenlik alanında bireysel öğrenme ve analiz süreçlerini desteklemek amacıyla hazırlanmış bir araştırma ve referans projesidir. Otomatik bir saldırı aracı geliştirmek yerine güvenlik mekanizmalarının çalışma mantığını, zafiyetlerin kök nedenlerini ve savunma yaklaşımlarını sade ve tutarlı bir yapıda ele alır.
+**Güvercin**, siber güvenlik alanında yapay zekâ destekli analiz yaklaşımını, güvenlik mekanizmalarının çalışma mantığını, yaygın web zafiyetlerinin kök nedenlerini ve savunma yöntemlerini sade ve tutarlı bir yapıda bir araya getiren bir projedir.
 
 ## Kapsam
 
 | Konu | İçerik |
 | :--- | :--- |
+| **Yapay Zekâ Modeli** | Web güvenliği ve zafiyet risk göstergelerini değerlendiren AI tabanlı analiz modeli |
 | **Temel Web Güvenliği** | Web uygulamaları ve API güvenliği prensipleri |
 | **Yaygın Zafiyetler** | XSS, SQL Injection ve CSRF zafiyetlerinin mantığı |
 | **Kimlik & Oturum** | Token tabanlı kimlik doğrulama ve session yönetimi |
